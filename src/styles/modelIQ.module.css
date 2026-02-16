@@ -1,0 +1,262 @@
+/* Custom AG Grid styles for Relationship Table */
+
+/* Header styling - blue theme to match the design */
+.ag-theme-alpine .ag-header {
+    background: #1e3a8a !important;
+    color: #fff !important;
+    border-bottom: 1px solid #1d4ed8 !important;
+}
+
+/* Header cell styling */
+.ag-theme-alpine .ag-header-cell {
+    background-color: #1e3a8a !important;
+    color: white !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3) !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+}
+
+.ag-theme-alpine .ag-header-cell:first-child {
+    border-right: 1px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+.ag-theme-alpine .ag-header-cell:last-child {
+    border-right: 1px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Header text and icons styling */
+.ag-theme-alpine .ag-header-cell-label,
+.ag-theme-alpine .ag-header-cell-text {
+    color: #fff !important;
+    font-weight: 600;
+}
+
+.ag-theme-alpine .ag-header-icon,
+.ag-theme-alpine .ag-sort-ascending-icon,
+.ag-theme-alpine .ag-sort-descending-icon,
+.ag-theme-alpine .ag-sort-none-icon,
+.ag-theme-alpine .ag-header-cell .ag-icon {
+    color: white !important;
+}
+
+.ag-theme-alpine .ag-header-cell .ag-header-cell-menu-button {
+    color: white !important;
+    opacity: 0.8 !important;
+}
+
+.ag-theme-alpine .ag-header-cell:hover .ag-header-cell-menu-button {
+    opacity: 1 !important;
+}
+
+/* Row and cell styling */
+.ag-theme-alpine .ag-row {
+    border-bottom: 1px solid #e5e7eb !important;
+    transition: background-color 0.2s ease !important;
+}
+
+.ag-theme-alpine .ag-row:hover {
+    background-color: #f8fafc !important;
+}
+
+.ag-theme-alpine .ag-row-odd {
+    background-color: #ffffff !important;
+}
+
+.ag-theme-alpine .ag-row-even {
+    background-color: #f9fafb !important;
+}
+
+.ag-theme-alpine .ag-cell {
+    color: #374151 !important;
+    border-right: 1px solid #e5e7eb !important;
+    font-size: 14px !important;
+    padding: 8px 12px !important;
+    line-height: 1.5 !important;
+}
+
+.ag-theme-alpine .ag-cell:last-child {
+    border-right: none !important;
+}
+
+.ag-theme-alpine .ag-cell-focus {
+    border: 2px solid #1e3a8a !important;
+    outline: none !important;
+}
+
+.ag-theme-alpine .ag-row-selected {
+    background-color: #eff6ff !important;
+}
+
+/* Pagination styling to match reference */
+.ag-theme-alpine .ag-paging-panel {
+    background-color: #f9fafb !important;
+    border-top: 1px solid #e5e7eb !important;
+    color: #374151 !important;
+    font-size: 15px !important;
+    min-height: 90px !important;
+    height: 90px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    padding: 0 18px !important;
+}
+
+.ag-theme-alpine .ag-paging-button {
+    color: #6b7280 !important;
+    border: 1px solid #d1d5db !important;
+    background-color: white !important;
+    margin: 0 2px !important;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s !important;
+    font-size: 18px !important;
+    min-width: 36px !important;
+    min-height: 36px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 8px !important;
+}
+
+.ag-theme-alpine .ag-paging-button:hover {
+    background-color: #f3f4f6 !important;
+    border-color: #9ca3af !important;
+}
+
+/* Navigation buttons styling */
+.ag-theme-alpine .ag-paging-button[aria-label*="First"],
+.ag-theme-alpine .ag-paging-button[aria-label*="Last"] {
+    background: #1e3a8a !important;
+    color: #fff !important;
+    border: none !important;
+    font-family: monospace !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+}
+
+.ag-theme-alpine .ag-paging-button[aria-label*="Previous"],
+.ag-theme-alpine .ag-paging-button[aria-label*="Next"] {
+    background: #1e3a8a !important;
+    color: #fff !important;
+    border: none !important;
+}
+
+/* Custom double arrows for First/Last buttons */
+.ag-theme-alpine .ag-paging-button[aria-label*="First"]::before {
+    content: "<<" !important;
+    color: #fff !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    font-family: monospace !important;
+}
+
+.ag-theme-alpine .ag-paging-button[aria-label*="Last"]::before {
+    content: ">>" !important;
+    color: #fff !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    font-family: monospace !important;
+}
+
+/* Hide original AG Grid icons in First/Last buttons */
+.ag-theme-alpine .ag-paging-button[aria-label*="First"] .ag-icon,
+.ag-theme-alpine .ag-paging-button[aria-label*="Last"] .ag-icon,
+.ag-theme-alpine .ag-paging-button[aria-label*="First"] span,
+.ag-theme-alpine .ag-paging-button[aria-label*="Last"] span {
+    display: none !important;
+}
+
+/* Disabled state styling */
+.ag-theme-alpine .ag-paging-button.ag-disabled {
+    color: #9ca3af !important;
+    cursor: not-allowed !important;
+    background: #d1d5db !important;
+    display: inline-flex !important;
+    opacity: 1 !important;
+}
+
+.ag-theme-alpine .ag-paging-button.ag-disabled:hover {
+    background: #d1d5db !important;
+    color: #9ca3af !important;
+    cursor: not-allowed !important;
+}
+
+.ag-theme-alpine .ag-paging-button[aria-label*="First"].ag-disabled,
+.ag-theme-alpine .ag-paging-button[aria-label*="Last"].ag-disabled,
+.ag-theme-alpine .ag-paging-button[aria-label*="Previous"].ag-disabled,
+.ag-theme-alpine .ag-paging-button[aria-label*="Next"].ag-disabled {
+    display: inline-flex !important;
+    background: #d1d5db !important;
+    color: #9ca3af !important;
+    cursor: not-allowed !important;
+    opacity: 1 !important;
+}
+
+.ag-theme-alpine .ag-paging-button[aria-label*="First"].ag-disabled::before,
+.ag-theme-alpine .ag-paging-button[aria-label*="Last"].ag-disabled::before {
+    color: #9ca3af !important;
+}
+
+/* White icons for Previous/Next buttons */
+.ag-theme-alpine .ag-paging-button[aria-label*="Previous"] span,
+.ag-theme-alpine .ag-paging-button[aria-label*="Next"] span,
+.ag-theme-alpine .ag-paging-button[aria-label*="Previous"] *,
+.ag-theme-alpine .ag-paging-button[aria-label*="Next"] *,
+.ag-theme-alpine .ag-paging-button[aria-label*="Previous"] .ag-icon,
+.ag-theme-alpine .ag-paging-button[aria-label*="Next"] .ag-icon,
+.ag-theme-alpine .ag-paging-button[aria-label*="Previous"] svg,
+.ag-theme-alpine .ag-paging-button[aria-label*="Next"] svg,
+.ag-theme-alpine .ag-paging-button[aria-label*="Previous"] svg path,
+.ag-theme-alpine .ag-paging-button[aria-label*="Next"] svg path {
+    color: #fff !important;
+    fill: #fff !important;
+    stroke: #fff !important;
+}
+
+/* Hover effects */
+.ag-theme-alpine .ag-paging-button[aria-label*="First"]:hover,
+.ag-theme-alpine .ag-paging-button[aria-label*="Last"]:hover,
+.ag-theme-alpine .ag-paging-button[aria-label*="Previous"]:hover,
+.ag-theme-alpine .ag-paging-button[aria-label*="Next"]:hover {
+    background: #1d4ed8 !important;
+    color: #fff !important;
+}
+
+.ag-theme-alpine .ag-paging-button[aria-label*="First"]:hover::before,
+.ag-theme-alpine .ag-paging-button[aria-label*="Last"]:hover::before {
+    color: #fff !important;
+}
+
+.ag-theme-alpine .ag-paging-button[aria-label*="Previous"]:hover span,
+.ag-theme-alpine .ag-paging-button[aria-label*="Next"]:hover span,
+.ag-theme-alpine .ag-paging-button[aria-label*="Previous"]:hover *,
+.ag-theme-alpine .ag-paging-button[aria-label*="Next"]:hover *,
+.ag-theme-alpine .ag-paging-button[aria-label*="Previous"]:hover svg,
+.ag-theme-alpine .ag-paging-button[aria-label*="Next"]:hover svg,
+.ag-theme-alpine .ag-paging-button[aria-label*="Previous"]:hover svg path,
+.ag-theme-alpine .ag-paging-button[aria-label*="Next"]:hover svg path {
+    color: #fff !important;
+    fill: #fff !important;
+    stroke: #fff !important;
+}
+
+/* Overlay styling */
+.ag-theme-alpine .ag-overlay-loading-wrapper,
+.ag-theme-alpine .ag-overlay-no-rows-wrapper {
+    background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.ag-theme-alpine .ag-overlay-loading-center,
+.ag-theme-alpine .ag-overlay-no-rows-center {
+    background-color: white !important;
+    border: 1px solid #e5e7eb !important;
+    border-radius: 6px !important;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+}
+
+.ag-theme-alpine .ag-overlay-loading-center {
+    padding: 20px !important;
+}
+
+.ag-theme-alpine .ag-overlay-no-rows-center {
+    padding: 40px 20px !important;
+}

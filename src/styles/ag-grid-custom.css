@@ -1,0 +1,253 @@
+/* Custom AG Grid styles to match the design requirements */
+
+/* Header styling - make it blue like the original table */
+.ag-theme-alpine .ag-header {
+    background: #1e3a8a !important;
+    color: #fff !important;
+    border-bottom: 1px solid #1e3a8a !important;
+}
+
+/* Clean header cell styling without shadows or extra effects */
+.ag-theme-alpine .ag-header-cell {
+    background-color: #1e3a8a !important;
+    color: white !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.5) !important;
+    font-weight: 500 !important;
+    box-shadow: none !important;
+    background-image: none !important;
+    border-image: none !important;
+    text-shadow: none !important;
+}
+
+/* Remove separator after last column (Actions) */
+.ag-theme-alpine .ag-header-cell:last-child,
+.ag-theme-alpine .ag-header-row .ag-header-cell:last-child,
+.ag-theme-alpine .ag-header-cell[col-id="actions"] {
+    border-right: none !important;
+}
+
+.ag-theme-alpine .ag-header-cell-label {
+    color: #fff !important;
+    font-weight: 600;
+}
+
+.ag-theme-alpine .ag-header-cell-text {
+    color: white !important;
+}
+
+/* White icons in header */
+.ag-theme-alpine .ag-header-icon,
+.ag-theme-alpine .ag-sort-ascending-icon,
+.ag-theme-alpine .ag-sort-descending-icon,
+.ag-theme-alpine .ag-sort-none-icon,
+.ag-theme-alpine .ag-header-cell .ag-icon {
+    color: white !important;
+}
+
+/* Ensure menu button is always present in DOM */
+
+.ag-theme-alpine .ag-header-cell .ag-header-cell-menu-button {
+    display: flex !important;
+    opacity: 0.7 !important;
+    visibility: visible !important;
+    transition: all 0.2s ease !important;
+    color: white !important;
+    background: transparent !important;
+    border: none !important;
+    cursor: pointer !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 20px !important;
+    height: 20px !important;
+    position: absolute !important;
+    right: 4px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+}
+
+/* Show menu button on header hover - more specific selector */
+.ag-theme-alpine .ag-header-cell:hover .ag-header-cell-menu-button {
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+/* Menu button icon styling */
+.ag-theme-alpine .ag-header-cell-menu-button .ag-icon,
+.ag-theme-alpine .ag-header-cell-menu-button .ag-icon-menu,
+.ag-theme-alpine .ag-header-cell-menu-button::before {
+    color: white !important;
+    font-size: 14px !important;
+}
+
+/* Hover effect for menu button */
+.ag-theme-alpine .ag-header-cell-menu-button:hover {
+    background: rgba(255, 255, 255, 0.2) !important;
+    border-radius: 3px !important;
+}
+
+/* Alternative approach - force show menu icon */
+.ag-theme-alpine .ag-header-cell-menu-button::after {
+    content: "⋮" !important;
+    color: white !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    line-height: 1 !important;
+}
+
+/* Row styling */
+.ag-theme-alpine .ag-row {
+    border-bottom: 1px solid #e5e7eb !important;
+}
+
+.ag-theme-alpine .ag-row:hover {
+    background-color: #f9fafb !important;
+}
+
+/* Cell styling */
+.ag-theme-alpine .ag-cell {
+    border-right: none !important;
+    display: flex !important;
+    align-items: center !important;
+    padding: 12px 16px !important;
+}
+
+/* Remove cell focus */
+.ag-theme-alpine .ag-cell-focus,
+.ag-theme-alpine .ag-cell-no-focus {
+    border: none !important;
+}
+
+/* Grid borders */
+.ag-theme-alpine {
+    border: 1px solid #e5e7eb !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+}
+
+/* Status cell badge colors */
+.ag-theme-alpine .ag-cell .status-badge-success {
+    background: #22c55e !important;
+    color: #fff !important;
+    border-radius: 9999px;
+    padding: 4px 12px;
+    font-weight: 600;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.ag-theme-alpine .ag-cell .status-badge-pending {
+    background: #facc15 !important;
+    color: #fff !important;
+    border-radius: 9999px;
+    padding: 4px 12px;
+    font-weight: 600;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.ag-theme-alpine .ag-cell .status-badge-failed {
+    background: #ef4444 !important;
+    color: #fff !important;
+    border-radius: 9999px;
+    padding: 4px 12px;
+    font-weight: 600;
+    font-size: 14px;
+    display: inline-block;
+}
+
+/* Refresh button styling */
+.refresh-btn {
+    background-color: #1e3a8a !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 6px !important;
+    padding: 8px 16px !important;
+    font-size: 15px !important;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+.refresh-btn:hover {
+    background-color: #174ea6 !important;
+    color: #fff !important;
+}
+
+/* Force hide pagination in dashboard RecentUploadsTable only */
+.dashboard-table .ag-paging-panel {
+    display: none !important;
+}
+
+.dashboard-table .ag-pagination {
+    display: none !important;
+}
+
+.dashboard-table .ag-pagination-panel {
+    display: none !important;
+}
+
+/* Ensure no pagination elements are visible in dashboard AG Grid tables */
+.dashboard-table .ag-paging-page-summary-panel,
+.dashboard-table .ag-paging-button,
+.dashboard-table .ag-paging-number,
+.dashboard-table .ag-paging-row-summary-panel {
+    display: none !important;
+}
+
+/* Additional pagination suppression for dashboard tables */
+.dashboard-table .ag-theme-alpine .ag-paging-panel,
+.dashboard-table.ag-theme-alpine .ag-pagination,
+.dashboard-table.ag-theme-alpine .ag-pagination-panel {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    overflow: hidden !important;
+}
+
+/* Hide any element containing pagination controls in dashboard tables */
+.dashboard-table .ag-root-wrapper .ag-root .ag-body-viewport-wrapper .ag-body-viewport+* {
+    display: none !important;
+}
+
+/* Target specific pagination elements that might appear */
+.dashboard-table [class*="ag-paging"],
+.dashboard-table [class*="ag-pagination"] {
+    display: none !important;
+}
+
+/* Additional comprehensive pagination suppression for dashboard tables */
+.dashboard-table .ag-theme-alpine .ag-paging-panel,
+.dashboard-table .ag-theme-alpine .ag-pagination-panel,
+.dashboard-table .ag-theme-alpine [class*="paging"],
+.dashboard-table .ag-theme-alpine [class*="pagination"] {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    width: 0 !important;
+    overflow: hidden !important;
+    opacity: 0 !important;
+}
+
+/* Force hide any bottom pagination area in dashboard tables */
+.dashboard-table .ag-root-wrapper-body .ag-root .ag-body-viewport-wrapper+*,
+.dashboard-table .ag-root .ag-body-viewport-wrapper+*,
+.dashboard-table .ag-body-viewport-wrapper+* {
+    display: none !important;
+}
+
+/* Hide pagination with more specific selectors */
+.ag-theme-alpine.dashboard-table .ag-paging-panel,
+.ag-theme-alpine.dashboard-table .ag-pagination-panel,
+.ag-theme-alpine .dashboard-table .ag-paging-panel,
+.ag-theme-alpine .dashboard-table .ag-pagination-panel {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+/* Hide any footer or bottom section that might contain pagination */
+.dashboard-table .ag-theme-alpine .ag-root-wrapper>*:last-child:not(.ag-body-viewport-wrapper),
+.dashboard-table .ag-theme-alpine .ag-root>*:last-child:not(.ag-body-viewport-wrapper) {
+    display: none !important;
+}

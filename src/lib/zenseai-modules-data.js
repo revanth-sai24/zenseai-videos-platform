@@ -96,7 +96,7 @@ export const zenseAIModules = {
       },
       {
         id:"nfum",
-        name:"AI Compliance Sentry Automating FCA Compliance for UK Insurance Comopany on RingCentral",
+        name:"AI Compliance Sentry Automating FCA Compliance for UK Insurance Company on RingCentral",
         description:"A compliance monitoring and Real‑time Agent Assist solution for RingCentral calls, built on the Databricks Lakehouse which ingests call recordings and/or live audio, generates transcripts, redacts PII, and applies an agentic compliance engine that blends deterministic rules with grounded AI to produce evidence‑backed findings and real‑time coaching.",
         videoLink:"/videos/NFUM.mp4",
         icon: HiGlobeAlt
